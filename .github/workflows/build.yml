@@ -14,7 +14,7 @@ on:
     - cron: '0 0 * * *'
 jobs:
   build:
-    uses: gardenlinux/package-build/.github/workflows/build.yml@b718d88508094c9df493b12f06f04eda2516220e # main
+    uses: gardenlinux/package-build/.github/workflows/build.yml@0921e311fe1d7e9da4c6a0b76d6a2d443faa6ad7 # main
     with:
       publish_release: ${{ github.event_name != 'pull_request' }}
       release: false
