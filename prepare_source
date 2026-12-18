@@ -1,7 +1,7 @@
 # vim: ft=bash
 #
 # commit sha from https://github.com/cyberus-technology/libvirt/commits/gardenlinux-staging/
-LIBVIRT_COMMIT_SHA="6a88b797dd307111ae6c746c478ff41f742de67b"
+LIBVIRT_COMMIT_SHA="4c11028a589c396dadb6ae340740caf496d31164"
 version_increment="0"
 
 UPSTREAM_VERSION="12.7.0"
