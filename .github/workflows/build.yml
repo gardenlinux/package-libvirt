@@ -12,6 +12,10 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '0 0 * * *'
+
+permissions:
+  contents: write
+
 jobs:
   build:
     uses: gardenlinux/package-build/.github/workflows/build.yml@0921e311fe1d7e9da4c6a0b76d6a2d443faa6ad7 # main
